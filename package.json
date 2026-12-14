@@ -5,8 +5,11 @@
   "description": "PT Bank Mandiri (Persero) Tbk Region VII / Jawa 2 — Credit Card Business Control Tower",
   "scripts": {
     "dev": "next dev -p 3010",
+    "dev:public": "node scripts/start-public.mjs dev",
     "build": "next build",
     "start": "next start -p 3010",
+    "start:public": "node scripts/start-public.mjs start",
+    "tunnel": "cloudflared tunnel --url http://localhost:3010",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "db:init": "node scripts/db-runner.mjs init",

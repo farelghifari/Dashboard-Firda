@@ -45,9 +45,12 @@ psql "$DATABASE_URL" -f database/database.sql
 
 ### 3. Run Application
 ```bash
-npm run dev       # Development server on http://localhost:3010
-npm run build     # Production build
-npm run start     # Production server on http://localhost:3010
+npm run dev           # Localhost only (http://localhost:3010)
+npm run dev:public    # Localhost + temporary public trycloudflare.com link
+npm run build         # Production build
+npm run start         # Production server on http://localhost:3010
+npm run start:public  # Production server + temporary public trycloudflare.com link
+npm run tunnel        # Tunnel only (if localhost:3010 is already running)
 ```
 
 ### 4. Verify Checks
